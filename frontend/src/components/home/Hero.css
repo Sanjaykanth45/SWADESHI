@@ -1,0 +1,426 @@
+
+/* =========================================
+   SWADESHI COMPACT LANDSCAPE HERO
+   Existing design preserved
+========================================= */
+
+.swadeshi-hero {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: #f8f6f0;
+}
+
+/* BACKGROUND IMAGE */
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.hero-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.hero-background img:hover {
+  transform: scale(1.03);
+}
+
+/* OVERLAY */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(248, 246, 240, 0.98) 0%,
+    rgba(248, 246, 240, 0.92) 20%,
+    rgba(248, 246, 240, 0.70) 45%,
+    rgba(248, 246, 240, 0.20) 70%,
+    transparent 100%
+  );
+}
+
+/* CONTENT */
+
+.hero-content {
+  width: min(1600px, 90%);
+  margin: 0 auto;
+  padding: 0;
+  position: relative;
+  z-index: 2;
+  display: flex;
+}
+
+/* GRID LAYOUT FOR IMAGE + TEXT */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.hero-copy {
+  max-width: 590px;
+}
+
+/* EYEBROW */
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ed7926;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+/* HEADING */
+
+.hero-copy h1 {
+  font-family: "Playfair Display", serif;
+  color: #164c3a;
+  font-size: clamp(48px, 4.5vw, 72px);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.hero-italic {
+  color: #ed7926;
+  font-style: italic;
+}
+
+/* DESCRIPTION */
+
+.hero-intro {
+  max-width: 530px;
+  color: #69675f;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-top: 17px;
+  margin-bottom: 0;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.hero-shop-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: #ed7926;
+  color: white !important;
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(237, 121, 38, 0.15);
+  transition: all 0.3s ease;
+}
+
+.hero-shop-button:hover {
+  background: #164c3a;
+  transform: translateY(-3px);
+}
+
+.hero-maker-button {
+  display: inline-flex;
+  align-items: center;
+  color: #164c3a !important;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.hero-maker-button:hover {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+/* STATISTICS */
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-top: 35px;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0 25px;
+  border-right: 1px solid rgba(22, 76, 58, 0.22);
+}
+
+.hero-stats div:first-child {
+  padding-left: 0;
+}
+
+.hero-stats div:last-child {
+  border-right: none;
+}
+
+.hero-stats strong {
+  font-family: "Playfair Display", serif;
+  color: #164c3a;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.hero-stats span {
+  color: #77756c;
+  font-size: 11px;
+}
+
+/* FLOATING CARD */
+
+.hero-floating-card {
+  position: absolute;
+  z-index: 4;
+  right: 10%;
+  bottom: 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 20px;
+  background: rgba(255, 253, 248, 0.94);
+  border-radius: 15px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(15px);
+}
+
+.hero-floating-card > svg {
+  color: #ed7926;
+  flex-shrink: 0;
+}
+
+.hero-floating-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-floating-card strong {
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  color: #164c3a;
+}
+
+.hero-floating-card span {
+  color: #888477;
+  font-size: 11px;
+}
+
+/* LARGE SCREENS */
+
+@media (min-width: 1600px) {
+  .swadeshi-hero {
+    min-height: 580px;
+  }
+
+  .hero-content {
+    width: 82%;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .swadeshi-hero {
+    min-height: 540px;
+  }
+
+  .hero-content {
+    width: 88%;
+  }
+
+  .hero-copy {
+    max-width: 530px;
+  }
+
+  .hero-copy h1 {
+    font-size: 58px;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(243, 232, 214, 0.99) 0%,
+      rgba(243, 232, 214, 0.94) 35%,
+      rgba(243, 232, 214, 0.65) 60%,
+      rgba(243, 232, 214, 0.12) 100%
+    );
+  }
+
+  .hero-floating-card {
+    right: 5%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .swadeshi-hero {
+    min-height: auto;
+    align-items: flex-start;
+  }
+
+  .hero-background img {
+    object-position: 60% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(243, 232, 214, 0.97) 0%,
+      rgba(243, 232, 214, 0.90) 55%,
+      rgba(243, 232, 214, 0.58) 100%
+    );
+  }
+
+  .hero-content {
+    width: 88%;
+    padding: 45px 0 100px;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(42px, 8vw, 58px);
+    letter-spacing: -1.5px;
+  }
+
+  .hero-intro {
+    font-size: 14px;
+    max-width: 420px;
+  }
+
+  .hero-stats {
+    margin-top: 30px;
+  }
+
+  .hero-stats div {
+    padding: 0 15px;
+  }
+
+  .hero-stats div:first-child {
+    padding-left: 0;
+  }
+
+  .hero-stats strong {
+    font-size: 21px;
+  }
+
+  .hero-stats span {
+    font-size: 10px;
+  }
+
+  .hero-floating-card {
+    right: 6%;
+    bottom: 15px;
+    padding: 12px 15px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .hero-content {
+    padding: 38px 0 95px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+  }
+
+  .hero-copy h1 {
+    font-size: 42px;
+    line-height: 1.13;
+  }
+
+  .hero-intro {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 15px;
+  }
+
+  .hero-buttons {
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  .hero-shop-button {
+    padding: 13px 17px;
+    font-size: 12px;
+  }
+
+  .hero-maker-button {
+    font-size: 12px;
+  }
+
+  .hero-stats {
+    margin-top: 27px;
+  }
+
+  .hero-stats div {
+    padding: 0 10px;
+  }
+
+  .hero-stats strong {
+    font-size: 18px;
+  }
+
+  .hero-stats span {
+    font-size: 9px;
+  }
+
+  .hero-floating-card {
+    right: 5%;
+    bottom: 12px;
+    padding: 10px 12px;
+  }
+
+  .hero-floating-card strong {
+    font-size: 12px;
+  }
+
+  .hero-floating-card span {
+    font-size: 10px;
+  }
+}

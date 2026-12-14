@@ -1,0 +1,190 @@
+
+.artisan-login-page {
+  min-height: 100vh;
+  background: #f8f3ec;
+  padding: 35px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "DM Sans", sans-serif;
+}
+
+.artisan-login-back {
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #164c3a;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.artisan-login-card {
+  width: 100%;
+  max-width: 460px;
+  background: #fffdf9;
+  padding: 42px;
+  border-radius: 18px;
+  box-shadow: 0 12px 45px rgba(22, 76, 58, 0.09);
+}
+
+.artisan-login-icon {
+  width: 62px;
+  height: 62px;
+  background: #e9eee8;
+  color: #164c3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  margin-bottom: 22px;
+}
+
+.artisan-login-eyebrow {
+  color: #c7773e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.artisan-login-card h1 {
+  color: #164c3a;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.artisan-login-description {
+  color: #77756f;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.artisan-login-card form label {
+  display: block;
+  color: #294b3d;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 18px 0 9px;
+}
+
+.artisan-input-wrap {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 14px;
+  border: 1px solid #e5e0d7;
+  border-radius: 9px;
+  background: #fff;
+  color: #8a9188;
+}
+
+.artisan-input-wrap:focus-within {
+  border-color: #164c3a;
+  box-shadow: 0 0 0 3px rgba(22, 76, 58, 0.08);
+}
+
+.artisan-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263b31;
+  font-size: 14px;
+  padding: 14px 0;
+}
+
+.artisan-password-toggle {
+  border: none;
+  background: transparent;
+  color: #77756f;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.artisan-login-options {
+  display: flex;
+  justify-content: flex-end;
+  margin: 13px 0 22px;
+}
+
+.artisan-login-options a,
+.artisan-login-footer a,
+.artisan-customer-link a {
+  color: #c7773e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.artisan-login-options a {
+  font-size: 13px;
+}
+
+.artisan-login-submit {
+  width: 100%;
+  min-height: 51px;
+  border: none;
+  border-radius: 9px;
+  background: #164c3a;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.artisan-login-submit:hover {
+  background: #103a2c;
+  transform: translateY(-1px);
+}
+
+.artisan-login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.artisan-login-error {
+  background: #fff0ed;
+  color: #a53627;
+  border: 1px solid #f2c9c1;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.artisan-login-footer,
+.artisan-customer-link {
+  text-align: center;
+  color: #77756f;
+  font-size: 13px;
+  margin-top: 24px;
+  line-height: 1.8;
+}
+
+.artisan-customer-link {
+  border-top: 1px solid #eee9e1;
+  padding-top: 18px;
+  margin-top: 20px;
+}
+
+@media (max-width: 520px) {
+  .artisan-login-page {
+    padding: 22px 15px;
+  }
+
+  .artisan-login-card {
+    padding: 28px 22px;
+  }
+
+  .artisan-login-card h1 {
+    font-size: 26px;
+  }
+}

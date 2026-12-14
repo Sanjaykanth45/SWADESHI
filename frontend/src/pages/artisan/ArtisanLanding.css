@@ -1,0 +1,541 @@
+
+.artisan-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background: #fffaf2;
+  color: #164c3a;
+  font-family: "DM Sans", sans-serif;
+}
+
+.artisan-navbar {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 250, 242, 0.96);
+  border-bottom: 1px solid #eee5d8;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(14px);
+}
+
+.artisan-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: #164c3a;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.artisan-logo-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(135deg, #fa923d, #ed7926);
+  box-shadow: 0 7px 18px rgba(237, 121, 38, 0.22);
+}
+
+.artisan-logo-dot {
+  color: #ed7926;
+}
+
+.artisan-login-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #164c3a;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.artisan-login-link:hover {
+  color: white;
+  background: #164c3a;
+  transform: translateY(-2px);
+}
+
+/* HERO */
+
+.artisan-hero {
+  min-height: 620px;
+  padding: 65px 7%;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: 65px;
+  background:
+    radial-gradient(circle at 5% 10%, #f8dfc4 0, transparent 32%),
+    linear-gradient(120deg, #f6efe3, #fff8ed);
+  position: relative;
+}
+
+.artisan-hero::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(237, 121, 38, 0.13);
+  border-radius: 50%;
+  top: -200px;
+  left: -100px;
+}
+
+.artisan-hero-content {
+  max-width: 590px;
+  position: relative;
+  z-index: 2;
+  animation: artisanFadeUp 0.8s ease both;
+}
+
+.artisan-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border-radius: 30px;
+  background: rgba(237, 121, 38, 0.09);
+  color: #d16d2d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.artisan-label svg {
+  animation: artisanLeaf 3s ease-in-out infinite;
+}
+
+.artisan-hero h1 {
+  margin: 25px 0 20px;
+  color: #164c3a;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(43px, 4.5vw, 67px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+
+.artisan-hero h1 span {
+  color: #ed7926;
+}
+
+.artisan-hero-content > p {
+  max-width: 510px;
+  color: #716b62;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.artisan-hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin: 32px 0 25px;
+}
+
+.artisan-start-btn,
+.artisan-login-btn {
+  min-height: 55px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 0 27px;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.artisan-start-btn {
+  color: white;
+  background: linear-gradient(135deg, #f58a35, #ed7926);
+  box-shadow: 0 9px 23px rgba(237, 121, 38, 0.23);
+}
+
+.artisan-start-btn:hover {
+  background: #164c3a;
+  box-shadow: 0 12px 25px rgba(22, 76, 58, 0.2);
+  transform: translateY(-4px);
+}
+
+.artisan-start-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.artisan-start-btn:hover svg {
+  transform: translateX(5px);
+}
+
+.artisan-login-btn {
+  color: #164c3a;
+  border: 1px solid #164c3a;
+  background: transparent;
+}
+
+.artisan-login-btn:hover {
+  color: white;
+  background: #164c3a;
+  transform: translateY(-4px);
+}
+
+.artisan-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #8b8174;
+  font-size: 14px;
+}
+
+.artisan-hero-note svg {
+  color: #ed7926;
+}
+
+/* HERO IMAGE */
+
+.artisan-hero-image {
+  height: 430px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: 0 25px 55px rgba(43, 54, 39, 0.17);
+  animation: artisanImageEnter 1s ease both;
+}
+
+.artisan-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.artisan-hero-image:hover img {
+  transform: scale(1.07);
+}
+
+.artisan-image-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 30px;
+  color: white;
+  background: rgba(22, 76, 58, 0.78);
+  backdrop-filter: blur(10px);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* BENEFITS */
+
+.artisan-benefits {
+  padding: 80px 7%;
+  background: #fffaf2;
+}
+
+.artisan-section-heading {
+  margin-bottom: 43px;
+  text-align: center;
+}
+
+.artisan-section-heading > span,
+.artisan-bottom-cta > div > span {
+  color: #ed7926;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+}
+
+.artisan-section-heading h2 {
+  margin: 12px 0;
+  color: #164c3a;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 3vw, 42px);
+}
+
+.artisan-section-heading p {
+  color: #898176;
+  font-size: 16px;
+}
+
+.artisan-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.artisan-benefit-card {
+  min-height: 190px;
+  padding: 25px 23px;
+  border: 1px solid #eee4d5;
+  border-radius: 18px;
+  background: white;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  animation: artisanFadeUp 0.7s ease both;
+  animation-delay: var(--card-delay, 0ms);
+}
+
+.artisan-benefit-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #ed7926, #164c3a);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+
+.artisan-benefit-card:hover {
+  transform: translateY(-8px);
+  border-color: #e9c5a5;
+  box-shadow: 0 18px 38px rgba(22, 76, 58, 0.09);
+}
+
+.artisan-benefit-card:hover::before {
+  transform: scaleX(1);
+}
+
+.artisan-benefit-icon {
+  width: 51px;
+  height: 51px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #ed7926;
+  background: #fff1e5;
+  transition: all 0.35s ease;
+}
+
+.artisan-benefit-card:hover .artisan-benefit-icon {
+  color: white;
+  background: #164c3a;
+  transform: rotate(-6deg) scale(1.07);
+}
+
+.artisan-benefit-card h3 {
+  margin: 19px 0 9px;
+  color: #164c3a;
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+}
+
+.artisan-benefit-card p {
+  margin: 0;
+  color: #898176;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* CTA */
+
+.artisan-bottom-cta {
+  margin-top: 65px;
+  padding: 48px 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-radius: 23px;
+  color: white;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(255,255,255,0.09), transparent 30%),
+    linear-gradient(120deg, #164c3a, #0e392c);
+  position: relative;
+  overflow: hidden;
+}
+
+.artisan-bottom-cta h2 {
+  margin: 10px 0;
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(25px, 3vw, 36px);
+}
+
+.artisan-bottom-cta p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+.artisan-bottom-cta a {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 25px;
+  border-radius: 30px;
+  color: white;
+  background: #ed7926;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.artisan-bottom-cta a:hover {
+  color: #164c3a;
+  background: white;
+  transform: translateY(-4px);
+}
+
+.artisan-footer {
+  padding: 23px;
+  border-top: 1px solid #eee5d8;
+  color: #91877b;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ANIMATIONS */
+
+@keyframes artisanFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes artisanImageEnter {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes artisanLeaf {
+  0%, 100% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(-15deg);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .artisan-hero {
+    gap: 35px;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .artisan-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .artisan-navbar {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .artisan-hero {
+    grid-template-columns: 1fr;
+    padding: 48px 6%;
+    gap: 35px;
+  }
+
+  .artisan-hero h1 {
+    font-size: clamp(40px, 9vw, 56px);
+  }
+
+  .artisan-hero-image {
+    height: 310px;
+  }
+
+  .artisan-benefits {
+    padding: 55px 6%;
+  }
+
+  .artisan-bottom-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 35px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .artisan-logo {
+    font-size: 20px;
+  }
+
+  .artisan-logo-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .artisan-login-link {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .artisan-hero-buttons {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .artisan-start-btn,
+  .artisan-login-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .artisan-hero-image {
+    height: 250px;
+  }
+
+  .artisan-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-benefit-card {
+    min-height: auto;
+  }
+
+  .artisan-bottom-cta a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .artisan-page *,
+  .artisan-page *::before,
+  .artisan-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

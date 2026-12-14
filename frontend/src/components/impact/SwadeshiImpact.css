@@ -1,0 +1,472 @@
+/* =================================
+   SWADESHI IMPACT SECTION
+================================= */
+
+.impact-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 110px 7%;
+  background:
+    radial-gradient(
+      circle at 10% 15%,
+      rgba(205, 151, 91, 0.12),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(205, 151, 91, 0.09),
+      transparent 30%
+    ),
+    #123e31;
+  color: #fffaf1;
+  font-family: "DM Sans", sans-serif;
+}
+
+.impact-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Background decoration */
+
+.impact-decoration {
+  position: absolute;
+  z-index: 0;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.impact-decoration::before,
+.impact-decoration::after {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  content: "";
+}
+
+.impact-decoration::before {
+  inset: 25px;
+}
+
+.impact-decoration::after {
+  inset: 55px;
+}
+
+.impact-decoration-one {
+  top: -180px;
+  right: -100px;
+}
+
+.impact-decoration-two {
+  bottom: -220px;
+  left: -160px;
+}
+
+/* =================================
+   HEADING
+================================= */
+
+.impact-heading {
+  max-width: 750px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.impact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 22px;
+  color: #e9ae79;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.impact-heading h2 {
+  margin: 0 0 22px;
+  color: #fffaf1;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 0.98;
+}
+
+.impact-heading h2 span {
+  color: #e9ae79;
+  font-style: italic;
+}
+
+.impact-heading > p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #c4d0c8;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* =================================
+   STATISTICS
+================================= */
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.impact-stat {
+  position: relative;
+  padding: 35px 25px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.045);
+  text-align: center;
+  backdrop-filter: blur(8px);
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.impact-stat:hover {
+  transform: translateY(-8px);
+  border-color: rgba(233, 174, 121, 0.65);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.impact-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(233, 174, 121, 0.45);
+  border-radius: 50%;
+  color: #e9ae79;
+}
+
+.impact-stat-number {
+  color: #f0bd8d;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(42px, 5vw, 60px);
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.impact-stat h3 {
+  margin: 12px 0 8px;
+  color: #fffaf1;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.impact-stat p {
+  max-width: 230px;
+  margin: 0 auto;
+  color: #b9c9be;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* =================================
+   DIVIDER
+================================= */
+
+.impact-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 75px 0 65px;
+  color: #e9ae79;
+}
+
+.impact-divider span {
+  width: 90px;
+  height: 1px;
+  background: rgba(233, 174, 121, 0.4);
+}
+
+/* =================================
+   SUBHEADING
+================================= */
+
+.impact-subheading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.impact-subheading > span {
+  color: #e9ae79;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.8px;
+}
+
+.impact-subheading h3 {
+  margin: 12px 0 0;
+  color: #fffaf1;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 500;
+}
+
+/* =================================
+   IMPACT FEATURE CARDS
+================================= */
+
+.impact-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.impact-feature-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 26px 23px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 4px;
+  background: #f8f3ec;
+  color: #164c3a;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.impact-feature-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.2);
+}
+
+.impact-feature-card.expanded {
+  border-color: #e9ae79;
+}
+
+.impact-feature-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.impact-feature-number {
+  color: #c5b59e;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.impact-feature-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  background: #e9eee5;
+  color: #164c3a;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.impact-feature-card:hover .impact-feature-icon {
+  transform: rotate(-8deg);
+  background: #164c3a;
+  color: #fffaf1;
+}
+
+.impact-feature-card h4 {
+  min-height: 55px;
+  margin: 0 0 12px;
+  color: #164c3a;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.impact-feature-card > p {
+  margin: 0 0 18px;
+  color: #77746d;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.impact-feature-detail {
+  overflow: hidden;
+  margin-bottom: 18px;
+  color: #52685a;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.impact-feature-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: auto;
+  padding: 15px 0 0;
+  border: none;
+  border-top: 1px solid #e7dfd4;
+  background: transparent;
+  color: #164c3a;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.impact-feature-button svg {
+  transition: transform 0.3s ease;
+}
+
+.impact-feature-button:hover svg {
+  transform: translate(3px, -3px);
+}
+
+.impact-arrow-active {
+  transform: rotate(90deg);
+}
+
+/* =================================
+   CLOSING MESSAGE
+================================= */
+
+.impact-closing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 75px;
+  text-align: center;
+}
+
+.impact-closing-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(233, 174, 121, 0.5);
+  border-radius: 50%;
+  color: #e9ae79;
+}
+
+.impact-closing > p {
+  margin: 0;
+  color: #fffaf1;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(21px, 3vw, 29px);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.impact-closing > p span {
+  color: #e9ae79;
+}
+
+.impact-closing-brand {
+  margin-top: 22px;
+  color: #aebfb2;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.impact-closing-brand span {
+  color: #e9ae79;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+  .impact-section {
+    padding: 85px 5%;
+  }
+
+  .impact-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+  .impact-section {
+    padding: 70px 20px;
+  }
+
+  .impact-heading {
+    margin-bottom: 42px;
+  }
+
+  .impact-stats {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .impact-stat {
+    padding: 25px 20px;
+  }
+
+  .impact-stat-icon {
+    margin-bottom: 12px;
+  }
+
+  .impact-divider {
+    margin: 50px 0;
+  }
+
+  .impact-divider span {
+    width: 50px;
+  }
+
+  .impact-feature-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .impact-feature-card {
+    padding: 25px;
+  }
+
+  .impact-feature-card h4 {
+    min-height: auto;
+  }
+
+  .impact-closing {
+    margin-top: 50px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .impact-stat,
+  .impact-feature-card,
+  .impact-feature-icon,
+  .impact-feature-button svg {
+    transition: none;
+  }
+}
